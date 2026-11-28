@@ -20,6 +20,14 @@ Open [http://localhost:3000](http://localhost:3000) to view the app.
 - **WhatsApp**: 03273172804
 - **Email**: s38454672@gmail.com
 - **Location**: Dubai, United Arab Emirates
-- ## Project Updates
-- Maintaining project features and updates.
-- feature/project-features
+## Technologies Used
+
+- HTML
+- CSS
+- JavaScript
+
+## Future Improvements
+
+- Improve responsive design
+- Enhance user experience
+- Add more transport-related features
